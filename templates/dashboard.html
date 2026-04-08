@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Dashboard</h2>
+
+<a href="/logout" class="btn btn-danger">Logout</a>
+
+<ul class="mt-3">
+    {% for activity in activities %}
+        <li>{{ activity.title }} - {{ activity.date }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
